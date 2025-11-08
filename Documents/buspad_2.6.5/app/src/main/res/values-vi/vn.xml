@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BusPad</string>
+    <string name="booking_ticket">Đặt Vé</string>
+    <string name="youtube">YouTube</string>
+    <string name="music">Âm Nhạc</string>
+    <string name="movie">Phim</string>
+    <string name="internet">Internet</string>
+    <string name="game">Trò Chơi</string>
+    <string name="khmer_sg" translatable="false">Bài Hát Khmer</string>
+    <string name="english_sg" translatable="false">Bài Hát Tiếng Anh</string>
+    <string name="remix_sg" translatable="false">Bài Hát Remix</string>
+    <string name="cartoon" translatable="false">Phim Hoạt Hình</string>
+    <string name="hollywood" translatable="false">Phim Hollywood</string>
+    <string name="khmer_comedy" translatable="false">Hài Khmer</string>
+    <string name="dubbed_khmer" translatable="false">Phim Lồng Ghép Khmer</string>
+    <string name="song" translatable="false">Bài Hát</string>
+</resources>
